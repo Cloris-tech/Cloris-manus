@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build output
+frontend/dist/
+
+# Environment & secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Vite cache
+frontend/node_modules/.vite/
+
+# OS
+Thumbs.db
+.DS_Store
